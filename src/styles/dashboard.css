@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #94a3b8;
+}
+
+.form-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.input-box {
+  flex: 1;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+.check-btn,
+.clear-btn {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.check-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.clear-btn {
+  background-color: #dc2626;
+  color: white;
+}
+
+.status-card {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.green {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.red {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+.history-panel {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.history-card {
+  background-color: #334155;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.error-box {
+  background-color: #7f1d1d;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.loading {
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
